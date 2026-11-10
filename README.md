@@ -9,18 +9,18 @@ The project focuses on simplicity, performance, and clean architecture, making i
 
 It provides a structured way to build graphical user interfaces, handle rendering, and separate hardware-specific code from higher-level UI logic.
 
-<br>
-
 ---
+
+<br>
 
 ## 📄 Documentation
 
 Full documentation is available here:  
 [View Documentation](https://krzysztof-szczepanik.github.io/stm32-embedded-gui-framework/)
 
-<br>
-
 ---
+
+<br>
 
 ## ✨ Features
 - Layered architecture: **UI / Render / Hardware**
@@ -28,9 +28,9 @@ Full documentation is available here:
 - Easy to extend and customize
 - Basic input support: joystick handling
 
-<br>
-
 ---
+
+<br>
 
 ## 🏗️ Project Structure
 ```
@@ -54,9 +54,9 @@ The project is divided into logical layers:
 - **Render** - drawing and graphics handling
 - **UI** - high-level user interface elements
 
-<br>
-
 ---
+
+<br>
 
 ## 🚀 Getting Started
 
@@ -93,9 +93,9 @@ The project is divided into logical layers:
 - It is designed as a complete framework, not a standalone library.
 - Porting to other hardware may require changes in the **HW layer**.
 
-<br>
-
 ---
+
+<br>
 
 ## 🎬 Demo
 
@@ -105,9 +105,9 @@ Demonstration of the framework running on the **STM32F429I-DISC1** board, using 
 
 https://github.com/user-attachments/assets/1e47f488-7ea2-4509-b212-893899036860
 
-<br>
-
 ---
+
+<br>
 
 ## 🖥️ UI Screens
 
@@ -128,9 +128,9 @@ Example screens available in the project:
     </tr>
 </table>
 
-<br>
-
 ---
+
+<br>
 
 ## ⚙️ Hardware Setup
 
@@ -212,16 +212,16 @@ The joystick connects to the **STM32F429I-DISC1** board via a breadboard, which 
 - Make sure to provide power to the joystick (+3V on the board, not +5V).  
 - This setup corresponds to the **washing machine controller example** included in the project, which can be run directly on the **STM32F429I-DISC1** board.
 
-<br>
-
 ---
+
+<br>
 
 ## 🤝 Contributing
 This project is not actively maintained, but you are welcome to fork it for personal use or experimentation.
 
-<br>
-
 ---
+
+<br>
 
 ## 📄 License
 This project is released under the **MIT License**. See the [LICENSE](./LICENSE) file for full details.
