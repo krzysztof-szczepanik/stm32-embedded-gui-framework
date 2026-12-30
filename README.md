@@ -71,7 +71,7 @@ The project is divided into logical layers:
    - **Option 1: Download ZIP** - click the Code → Download ZIP button on GitHub, then extract it to a folder.
 
    - **Option 2: Clone the repository (requires Git)**
-     ```
+     ```bash
      git clone https://github.com/krzysztof-szczepanik/stm32-embedded-gui-framework.git
      ```
      
